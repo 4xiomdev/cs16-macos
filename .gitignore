@@ -1,0 +1,14 @@
+# Game assets and binaries (copyrighted, not distributable)
+build/
+staging/
+downloads/
+extract/
+logs/
+
+# macOS
+.DS_Store
+*.dmg
+
+# Temporary
+*.tmp
+*.log
